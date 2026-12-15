@@ -135,6 +135,15 @@ Para Android:
 npx expo start --android
 ```
 
+## Documentação Técnica
+
+A documentação técnica detalhada (arquitetura, fluxos, stack/ferramentas e referência completa da API) está disponível na pasta [`docs/`](./docs/README.md):
+
+- [Visão Geral e Execução Rápida](./docs/README.md)
+- [Arquitetura e Fluxos do Sistema](./docs/ARQUITETURA_E_FLUXOS.md)
+- [Ferramentas, Stack e Design System](./docs/FERRAMENTAS_E_STACK.md)
+- [Documentação de Conexão com a API](./docs/API.md)
+
 ## Status atual
 
 Protótipo inicial funcional, com telas demonstrativas e dados mockados. Ainda não há backend, banco de dados, autenticação real ou chatbot com IA real.
