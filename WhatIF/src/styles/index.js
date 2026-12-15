@@ -1,1 +1,1 @@
-export * from '../constants/colors';
+export * from '../theme/tokens';
